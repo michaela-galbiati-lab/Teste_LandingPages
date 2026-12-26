@@ -1,75 +1,41 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
+# Casa do Sentido — Psicanálise & Cultura
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto autoral demonstrativo de uma experiência institucional e editorial. Amplia a versão anterior do repositório mantendo a identidade Casa do Sentido, os conceitos dos três encontros, a biblioteca fictícia e os roteiros culturais. Não representa uma empresa, programação ou atendimento clínico real.
 
-## Available Scripts
+## Experiência
 
-In the project directory, you can run:
+- Home editorial com arte geométrica original em CSS.
+- Perspectiva, três palestras com detalhes, biblioteca com três cadernos e respectivos sumários, três programas culturais com roteiros individuais, perguntas frequentes.
+- Planejador de encontro **fictício** com opções predefinidas de tema, formato, público, modalidade e tamanho do grupo. Calcula capacidade, número de sessões, tempo e programação, e exporta um TXT local. Não recebe nomes, contatos, dados de saúde ou qualquer texto pessoal, não usa APIs e não envia dados.
+- Filtro de formações, navegação por hash (links diretos funcionam em hosting estático), recuperação de rota inválida, suporte aos antigos links por hash, menu responsivo, navegação por teclado e estados de foco.
+- Capas e arte são ilustrações originais em CSS; nenhuma mídia legada é referenciada. As obras e programas são ilustrativos e não estão disponíveis para compra, reserva, certificação ou matrícula.
 
-### `npm start`
+## Executar
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Node 22+ e npm. As dependências mantêm o lockfile existente do Create React App.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm ci
+npm start
+```
 
-### `npm test`
+Testes e build:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+CI=true npm test -- --watchAll=false --runInBand
+CI=true npm run build
+```
 
-### `npm run build`
+O build estático fica em `build/`, compatível com os projetos Vercel existentes. Não exige backend, banco, variáveis de ambiente ou configuração de serviços externos. Nenhum formulário coleta dados. Os demais arquivos históricos permanecem no repositório, sem importação pelo novo app.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Arquitetura
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- `src/App.js`: componentes e roteamento por hash, navegação e experiência responsiva.
+- `src/data.js`: catálogo conceitual e funções puras do planejador (`buildPlan`, `planText`).
+- `src/App.css` / `src/index.css`: linguagem visual e responsividade.
+- `src/App.test.js`: testes de combinações, limites, fluxo do planejador, filtros e navegação.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+O projeto é uma demonstração de software de natureza cultural e educacional, não aconselhamento médico ou psicológico, diagnóstico, tratamento, assistência clínica, formação profissional ou evento real.
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# Teste_LandingPages
-LandingPages
->>>>>>> bf19262f3be47e185d486012fe470a18dd45cd85
+## Estudos e acervo
+O site integra três fichas teóricas, oito ensaios editoriais originais, oito referências bibliográficas clássicas e filtros de pesquisa. A seção sobre liberdade de consciência referencia o artigo 18 da Declaração Universal da ONU e distingue direitos de modelos psíquicos. Os cadernos anteriores são exemplos, não publicações reais. Nenhuma publicação foi atribuída a Marcos Galbiati sem confirmação bibliográfica.
